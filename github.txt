@@ -1,0 +1,6 @@
+github
+
+
+mkdir -p splash-page/assets/{css,js,img}
+cd splash-page
+touch index.html assets/css/styles.css assets/js/main.js .gitignore README.md
